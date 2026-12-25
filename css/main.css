@@ -20,6 +20,13 @@ body {
   perspective: 1000px;
 }
 
+.music-player {
+  position: fixed;
+  bottom: 1rem;
+  z-index: 100;
+  width: min(320px, calc(100vw - 2rem));
+}
+
 .night {
   position: fixed;
   left: 50%;
