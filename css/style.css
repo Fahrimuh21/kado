@@ -23,34 +23,65 @@ body{
     font-weight: 900;
 }
 .greetings > span{
-    animation: glow 2.5s ease-in-out infinite;
+    display: inline-block;
+    animation: glow 4.2s ease-in-out infinite;
 }
 @keyframes glow{
     0%, 100%{
-        color: #fff;
-        text-shadow: 0 0 12px #39c6d6, 0 0 50px #39c6d6, 0 0 100px #39c6d6;
+        color: #f8ffff;
+        transform: translateY(0);
+        text-shadow: 0 0 12px #39c6d6, 0 0 36px #39c6d6, 0 0 72px #39c6d6;
     }
-    10%, 90%{
-        color: #111;
-        text-shadow: none;
+    50%{
+        color: #b9fbff;
+        transform: translateY(-5px);
+        text-shadow: 0 0 5px #39c6d6, 0 0 18px #39c6d6;
     }
 }
 .greetings > span:nth-child(2){
-    animation-delay: .2s ;
+    animation-delay: .35s ;
 }
 .greetings > span:nth-child(3){
-    animation-delay: .4s ;
+    animation-delay: .7s ;
 }
 .greetings > span:nth-child(4){
-    animation-delay: .6s;
+    animation-delay: 1.05s;
 }
 .greetings > span:nth-child(5){
-    animation-delay: .8s;
+    animation-delay: 1.4s;
 }
 
 .description{
     font-size: 1.5rem;
     margin-bottom: 20px;
+    opacity: 0;
+    animation: soft-arrive 1.4s 1.2s cubic-bezier(.2,.75,.25,1) forwards;
+}
+
+.button{
+    opacity: 0;
+    animation: soft-arrive 1.4s 2s cubic-bezier(.2,.75,.25,1) forwards;
+}
+
+.button button{
+    padding: 12px 24px;
+    border: 1px solid rgba(57, 198, 214, .7);
+    border-radius: 999px;
+    background: linear-gradient(135deg, #b9fbff, #39c6d6);
+    box-shadow: 0 0 22px rgba(57, 198, 214, .25);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.button button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 0 32px rgba(57, 198, 214, .55);
+}
+
+.button a{ display: block; }
+
+@keyframes soft-arrive{
+    from{ opacity: 0; transform: translateY(18px); filter: blur(5px); }
+    to{ opacity: 1; transform: translateY(0); filter: blur(0); }
 }
 
 .button a{

@@ -1325,4 +1325,52 @@ body {
 .container * {
   -webkit-animation-play-state: paused !important;
           animation-play-state: paused !important;
-}/*# sourceMappingURL=main.css.map */
+}
+
+/* Slower, softer movement keeps the flower reveal on screen longer. */
+.flower--1, .flower--2, .flower--3 {
+  animation-duration: 7s;
+  animation-timing-function: ease-in-out;
+}
+.flower__line {
+  animation-duration: 6s;
+  animation-timing-function: cubic-bezier(.2, .7, .25, 1);
+}
+.flower__leafs {
+  animation-duration: 3.2s;
+  animation-timing-function: cubic-bezier(.2, .8, .25, 1);
+}
+.flower__line__leaf {
+  animation-duration: 1.25s;
+  animation-timing-function: cubic-bezier(.2, .8, .25, 1);
+}
+.flower__light {
+  animation-duration: 6s;
+  animation-timing-function: ease-in-out;
+}
+.flower__grass--1, .flower__grass--2,
+.flower__g-long, .flower__g-right--1, .flower__g-right--2,
+.flower__g-front, .flower__g-fr {
+  animation-duration: 5s;
+  animation-timing-function: ease-in-out;
+}
+.long-g .leaf {
+  animation-duration: 6s;
+  animation-timing-function: ease-in-out;
+}
+.grow-ans, .growing-grass,
+.flower__grass__leaf, .flower__g-front__leaf-wrapper,
+.flower__g-fr__leaf {
+  animation-duration: 2.8s;
+  animation-timing-function: cubic-bezier(.2, .75, .25, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flower--1, .flower--2, .flower--3,
+  .flower__grass--1, .flower__grass--2,
+  .flower__g-long, .flower__g-right--1, .flower__g-right--2,
+  .flower__g-front, .flower__g-fr, .long-g .leaf, .flower__light {
+    animation-duration: 12s;
+  }
+}
+/*# sourceMappingURL=main.css.map */
